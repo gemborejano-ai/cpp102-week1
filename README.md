@@ -1,1 +1,7 @@
-GEM KELLY B REJANO CPP102 - Programming Logic and Design 1CPE-B
+NAME: Gem Kelly B. Rejano
+
+COURSE: CPP102 - Programming Login and Design
+
+SECTION: 1CPE-B
+
+WEEK 1 REFLECTION: 
